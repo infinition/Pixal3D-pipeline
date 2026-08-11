@@ -1,4 +1,6 @@
-﻿# Pixal3D Pipeline
+<img width="254" height="255" alt="image-removebg-preview (4)" src="https://github.com/user-attachments/assets/62c37ef5-bf43-49c0-8dea-637a990b9ab9" />
+
+ # Pixal3D Pipeline
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/infinition)
 
