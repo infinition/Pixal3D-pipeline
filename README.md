@@ -1,4 +1,6 @@
-<img width="254" height="255" alt="image-removebg-preview (4)" src="https://github.com/user-attachments/assets/62c37ef5-bf43-49c0-8dea-637a990b9ab9" />
+<p align="center">
+  <img src=".github/Pixal3D-pipeline.png" alt="Pixal3D-pipeline icon" width="254" height="255" />
+</p>
 
  # Pixal3D Pipeline
 
